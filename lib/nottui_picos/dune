@@ -1,9 +1,9 @@
 (library
  (name nottui_picos)
- (public_name nottui_picos)
+ (public_name nottui_picos_eli)
  (libraries
-  lwd_picos
-  nottui
+  lwd_picos_eli
+  nottui_eli
   picos
   picos_std.structured
   picos_io

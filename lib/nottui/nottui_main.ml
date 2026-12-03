@@ -268,14 +268,6 @@ end = struct
 end
 
 module Ui = struct
-  (** convinience method to take a str and turn it into a unicode char*)
-  let make_uchar str =
-    let a = String.get_utf_8_uchar str 0 in
-    if a |> Uchar.utf_decode_is_valid
-    then a |> Uchar.utf_decode_uchar
-    else failwith "not a unicode string"
-  ;;
-
   module Border = struct
     type style =
       { tl : Uchar.t
@@ -716,6 +708,8 @@ module Ui = struct
   let zcat xs = Lwd_utils.reduce pack_z xs
   let has_focus t = Focus.has_focus t.focus
 
+  type scrollbar_thumb_style = [ `Rectangle | `Round ]
+
   type global_config_t=
   {
     mutable border_style:Border.style;
@@ -723,13 +717,15 @@ module Ui = struct
 
     mutable border_style_focused:Border.style ;
     mutable border_attr_focused:A.t ;
+    mutable scrollbar_thumb_style:scrollbar_thumb_style;
   }
 ;;
   let global_config={
     border_style=Border.unicode;
     border_style_focused= Border.unicode_bold;
     border_attr=A.empty;
-    border_attr_focused= A.fg A.blue
+    border_attr_focused= A.fg A.blue;
+    scrollbar_thumb_style=`Rectangle
     }
   ;;
 

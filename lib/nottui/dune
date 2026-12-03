@@ -2,7 +2,6 @@
 
 (library
  (name nottui)
- (public_name nottui)
+ (public_name nottui_eli)
  (wrapped true)
- (libraries lwd notty notty.unix signal logs)
- )
+ (libraries lwd_eli notty_eli notty_eli.unix signal logs))

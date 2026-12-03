@@ -1,3 +1,0 @@
-pin-depends: [
-["lwd.dev" "git+https://github.com/faldor20/lwd#c19bc2fd55c2de977cdd283458ce06402b08febe"]
-]

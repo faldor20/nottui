@@ -2,28 +2,22 @@
  (name minimal)
  (modules minimal)
  (modes byte exe)
- (libraries notty notty.unix nottui))
+ (libraries notty_eli notty_eli.unix nottui_eli lwd_picos_eli))
 
 (executable
  (name misc)
  (modules misc)
  (modes byte exe)
- (libraries notty notty.unix nottui))
+ (libraries notty_eli notty_eli.unix nottui_eli lwd_picos_eli))
 
 (executable
  (name reranger)
  (modules reranger)
  (modes byte exe)
- (libraries notty notty.unix nottui))
+ (libraries notty_eli notty_eli.unix nottui_eli lwd_picos_eli))
 
 (executable
  (name stress)
  (modules stress)
  (modes byte exe)
- (libraries notty notty.unix nottui))
-
-(executable
- (name pretty)
- (modules pretty)
- (modes byte exe)
- (libraries nottui-pretty notty notty.unix nottui))
+ (libraries notty_eli notty_eli.unix nottui_eli lwd_picos_eli))

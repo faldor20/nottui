@@ -4,7 +4,7 @@ all:
 clean:
 	dune clean
 
-TESTS=minimal misc reranger stress pretty \
+TESTS=minimal misc reranger stress
 RUN_TESTS_BC=$(patsubst %, run-%, $(TESTS))
 RUN_TESTS_EXE=$(patsubst %, run-%.exe, $(TESTS))
 
